@@ -1,0 +1,7 @@
+- TO develop this GeoTracker app i used tool and technology like MVVM Architecture, Hilt DI, Coroutine, Datastore and to write logical code use kotlin.
+- Foreground location tracking service (FusedLocationProvider).
+- Offline persistence with Room: unsynced locations stored locally.
+- SyncManager using Retrofit with Gson to push batches of unsynced locations to server in idempotent way.
+- WorkManager SyncWorker for periodic background sync and a manual "Sync Now".
+- Compose UI: current coords, unsynced count, last sync timestamp, battery percent, Start/Stop/Sync buttons.
+- Basic battery-aware heuristics in ViewModel (reduction of update frequency is simulated; extend in LocationService).
